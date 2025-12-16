@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>CGPA Calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="app-header">
+            <h1>CGPA Calculator</h1>
+            <p>Smart cumulative CGPA calculation</p>
+        </header>
+
+        <!-- PREVIOUS ACADEMIC RECORD -->
+        <section class="result-container">
+            <h3>Previous Academic Record</h3>
+
+            <div class="result-row input-row">
+                <span>CGPA till last semester</span>
+                <input type="number" id="prevCgpa" step="0.01" placeholder="8.00" class="dark-input">
+            </div>
+
+            <div class="result-row input-row">
+                <span>Current semester </span>
+                <input type="number" id="semesterNumber" placeholder="5" class="dark-input">
+            </div>
+        </section>
+
+        <!-- SUBJECTS -->
+        <main class="subjects-container" id="subjectsContainer">
+
+            <div class="subject-card">
+                <div class="input-group">
+                    <label>Marks</label>
+                    <input type="number" class="marks-input" min="0" max="100" placeholder="78">
+                </div>
+
+                <div class="input-group">
+                    <label>Credits</label>
+                    <select class="credits-input">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+
+                <div class="grade-box">
+                    Grade <span class="grade-point">–</span>
+                </div>
+
+                <button class="remove-btn" disabled>Remove</button>
+            </div>
+
+        </main>
+
+        <!-- ACTIONS -->
+        <div class="actions">
+            <button id="addSubjectBtn">Add Subject</button>
+        </div>
+
+        <!-- RESULT -->
+        <footer class="result-container">
+
+            <h3>Final Result</h3>
+
+            <div class="result-grid">
+
+                <!-- CGPA RING -->
+                <div class="cgpa-ring">
+                    <div class="cgpa-value">
+                        <span id="finalCgpa">0.00</span>
+                        <small>CGPA</small>
+                    </div>
+                </div>
+
+                <!-- DETAILS -->
+                <div class="result-details">
+                    <div class="result-row">
+                        <span>Total Credits</span>
+                        <span id="totalCredits">0</span>
+                    </div>
+
+                    <div class="result-row">
+                        <span>Total Points</span>
+                        <span id="totalPoints">0</span>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
